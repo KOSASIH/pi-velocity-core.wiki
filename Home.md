@@ -21,3 +21,15 @@ Lastly, the Pi Network's impressive daily transaction volume, which can exceed o
 
 Overall, pi-velocity-core enhances the transaction processing speed in Pi Network by providing an innovative technology foundation that enables high transaction processing speeds, faster block confirmation times, and efficient global transfers, while also ensuring the network's ability to handle future growth.
 
+# Are there any specific requirements to use pi-velocity-core for high-speed transactions?
+
+To ensure high-speed transactions when using pi-velocity-core, there are a few considerations to keep in mind:
+
+1. **Reduce Work in Process (WIP):** Excessive WIP can decrease productivity and hinder the flow of value. It's important to limit the amount of work in process to what the team can handle.
+2. **Address Bottlenecks:** Bottlenecks can significantly slow down the flow of value. Identifying and addressing these bottlenecks is crucial for improving transaction speed.
+3. **Minimize Handoffs and Dependencies:** Excessive handoffs and dependencies can disrupt the flow and slow down transactions. It's important to keep these to a minimum where possible.
+4. **Optimize Feedback Mechanisms:** Fast feedback is crucial for high-speed transactions. Ensure that your solution has effective mechanisms for providing and receiving feedback.
+5. **Work in Small Batches:** Working in large batches can lead to delayed feedback and rework. It's more effective to work in small, manageable batches.
+6. **Ensure Adequate Time in the Zone:** This is a highly productive mental state that can significantly improve transaction speed. Ensure that your team has sufficient time to enter and sustain this state.
+
+Remember, these are general best practices and may need to be adapted to your specific use case.
